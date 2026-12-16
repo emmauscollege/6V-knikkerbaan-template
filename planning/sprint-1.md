@@ -1,6 +1,5 @@
 # SPRINT 1 – MARBLE MANIA
-Periode: 27 oktober - 16 november
-Aantal lessen: 
+Periode: Week 1-2 van het project
 
 Elke sprint duurt meestal twee weken en heeft meestal 4 lessen. 
 Vul dit document in aan het begin van de sprint.

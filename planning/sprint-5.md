@@ -1,6 +1,5 @@
 # SPRINT 5 – MARBLE MANIA
-Periode: 12 januari - 25 januari
-Aantal lessen: 
+Periode: Week 9-10 van het project
 
 Elke sprint duurt meestal twee weken en heeft meestal 4 lessen. 
 Vul dit document in aan het begin van de sprint.
